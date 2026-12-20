@@ -1,1 +1,1 @@
-# Task 1: Customer churn prediction
+# Task 2: Fraud / transaction risk detection
