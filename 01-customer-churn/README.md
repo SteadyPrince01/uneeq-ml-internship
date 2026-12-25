@@ -83,5 +83,5 @@ Top drivers (random forest feature importance):
 **Tools:** Python, pandas, matplotlib, seaborn, scikit-learn, Google Colab
 
 ## Demo video
-🎥 YouTube: *(add link)*
-💼 LinkedIn post: *(add link)*
+🎥 YouTube: *((https://youtu.be/NKmlKwzdMIY))*
+💼 LinkedIn post: *((https://lnkd.in/p/eiiN8idD))*
